@@ -1,0 +1,9 @@
+outcome,n_unweighted,n_groups,wald_chi2,df,p_value,analysis,p_fdr_bh,significant_fdr_05
+CREATEFF,7016,6,24.935003065665462,5,0.0001434182531057359,Primary: 6 upper-secondary school types,0.0001434182531057359,True
+IMAGINE,6983,6,63.57342390295315,5,2.2144557675110394e-12,Primary: 6 upper-secondary school types,2.9526076900147193e-12,True
+CREATOP,7002,6,104.7075098091331,5,5.373054971656871e-21,Primary: 6 upper-secondary school types,1.0746109943313743e-20,True
+OPENART,6978,6,489.6075161108543,5,1.3974233545477882e-103,Primary: 6 upper-secondary school types,5.589693418191153e-103,True
+CREATEFF,6933,5,24.88548517449515,4,5.304854016287317e-05,Sensitivity: school types with >=5 sampled schools,5.304854016287317e-05,True
+IMAGINE,6900,5,58.9019821533494,4,4.9339929071184414e-12,Sensitivity: school types with >=5 sampled schools,9.867985814236883e-12,True
+CREATOP,6919,5,91.98585413385011,4,4.9837708455559585e-19,Sensitivity: school types with >=5 sampled schools,1.9935083382223834e-18,True
+OPENART,6895,5,55.08739591714973,4,3.114828950245484e-11,Sensitivity: school types with >=5 sampled schools,4.1531052669939786e-11,True

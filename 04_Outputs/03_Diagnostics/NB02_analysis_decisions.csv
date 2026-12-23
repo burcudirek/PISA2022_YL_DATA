@@ -1,0 +1,9 @@
+issue,decision,rationale
+Missing outcomes,Outcome-specific complete-case analysis,Outcome scores will not be imputed in primary analyses.
+Missing predictors,Complete-case within each outcome model initially,Overall predictor missingness is low; sensitivity analysis can be added if needed.
+Survey weights,Always retain W_FSTUWT and W_FSTURWT1-80,Point estimates and BRR-Fay uncertainty will respect PISA design.
+School type,Retain all groups during QC,Small groups are flagged rather than automatically deleted.
+Lower Secondary School,Flag for sensitivity analysis,Very small group; primary school-type inference may require exclusion as a pre-specified sensitivity decision.
+Sport / Fine Arts High School,Flag for cautious interpretation,Small student and school counts may yield imprecise estimates.
+Outliers,No automatic trimming/winsorization,WLE and ESCS extremes are retained unless a documented data error is found.
+Correlations in NB02,Exploratory only,Inferential correlations with BRR-Fay SE/CI will be produced later.

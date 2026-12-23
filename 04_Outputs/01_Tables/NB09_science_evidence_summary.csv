@@ -1,0 +1,5 @@
+term,beta_points_per_predictor_SD,beta_outcome_SD_units,ci95_low_points,ci95_high_points,p_fdr_bh,significant_fdr_05,significant_in_focal_model,joint_direction,evidence_pattern
+ESCS,18.664209783402207,0.21170620130198942,15.48631094812654,21.842108618677873,4.627065540828742e-30,True,,Positive,Baseline socioeconomic association
+CREATEFF,-0.9279288968508667,-0.010518072065454704,-3.321556639206142,1.4656988455044089,0.487055326668543,False,True,Negative,Shared/attenuated in joint model
+CREATOP,11.025105549603776,0.12504462410590936,8.201816112551157,13.848394986656395,3.899136027671605e-14,True,True,Positive,Robust unique association
+OPENART,0.9431129280072952,0.0106943921506117,-1.7166013820042805,3.602827238018871,0.487055326668543,False,True,Positive,Shared/attenuated in joint model

@@ -1,0 +1,9 @@
+﻿issue,decision,rationale
+Point estimates,W_FSTUWT,Final student weight used for weighted statistics.
+Sampling variance,BRR-Fay with 80 replicate weights,Variance = 0.05 * sum((replicate estimate - full estimate)^2).
+Confidence intervals,Normal approximation,95% CI = estimate ± 1.96 * SE.
+Missing outcomes,Variable/outcome-specific available cases,Outcome values are not imputed in primary descriptive analyses.
+Outliers,Retained,No trimming/winsorization without documented data error.
+National estimates,"All 7,250 students retained",Lower-secondary students remain in national estimates.
+School-type descriptives,Upper-secondary groups only,Lower Secondary School excluded from primary school-type comparisons because n=16 across 2 schools and very high outcome missingness.
+Sport/Fine Arts,Retained with caution,Only 83 students across 2 schools; uncertainty is shown explicitly through BRR-Fay confidence intervals.

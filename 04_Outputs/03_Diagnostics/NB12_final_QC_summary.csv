@@ -1,0 +1,12 @@
+check,value,pass
+all_upstream_qc_pass,True,True
+master_evidence_rows,3,True
+direct_summary_rows,4,True
+moderation_summary_rows,3,True
+indirect_summary_rows,3,True
+creatop_joint_unique_supported,True,True
+creatop_parallel_indirect_supported,True,True
+no_supported_moderation,True,True
+methods_draft_exists,True,True
+results_draft_exists,True,True
+discussion_notes_exists,True,True

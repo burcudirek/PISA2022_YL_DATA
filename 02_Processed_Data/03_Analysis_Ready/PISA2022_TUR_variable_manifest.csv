@@ -1,0 +1,16 @@
+﻿variable,label,level,type,role
+CREATEFF,Creative self-efficacy,Student,Continuous WLE,Outcome
+IMAGINE,Imagination and adventurousness,Student,Continuous WLE,Outcome
+CREATOP,Creativity and openness to intellect,Student,Continuous WLE,Outcome
+OPENART,Openness to art and reflection,Student,Continuous WLE,Outcome
+ESCS,"Index of economic, social and cultural status",Student,Continuous index,Predictor
+CREATSCH,Creative school and class environment,Student perception,Continuous WLE,Predictor
+ST004D01T,"Student standardized gender (1=Female, 2=Male)",Student,Categorical,Source predictor
+GENDER,Readable gender label derived from ST004D01T,Student,Categorical,Predictor
+STRATUM,PISA sampling stratum,Sampling design,Categorical,Design/source
+SCHOOL_TYPE,Türkiye school type derived from STRATUM,School context,Categorical,Predictor
+PROGN,Unique national study programme code,Student/programme,Categorical,Context/QC
+CNTSCHID,International school ID,School,Identifier,ID/cluster
+CNTSTUID,International student ID,Student,Identifier,ID
+W_FSTUWT,Final student weight,Sampling design,Weight,Main weight
+W_FSTURWT1-80,80 BRR-Fay replicate weights,Sampling design,Weights,Variance estimation

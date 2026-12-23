@@ -1,0 +1,13 @@
+issue,decision,rationale
+Primary analytic population,Upper-secondary PISA 2022 Türkiye students in six school-type groups,Lower Secondary excluded from school-type regression because n=16 across 2 schools and very high outcome missingness.
+Same-sample nested models,M1–M4 fitted on each outcome's M4 complete-case sample,Required for valid interpretation of ΔR² across nested models.
+Point estimates,Weighted least squares using W_FSTUWT,Final student weight used in every primary model.
+Variance estimation,BRR-Fay using W_FSTURWT1–80,Coefficient covariance = 0.05 * sum outer products of replicate deviations.
+Reference gender,Male,Female coefficient is adjusted Female − Male difference.
+Reference school type,Anatolian High School,Largest school-type group and stable reference category.
+Standardized coefficients,"Outcome, ESCS and CREATSCH re-standardized under each replicate weight",Propagates survey-weight uncertainty into standardized coefficient SEs.
+School type primary inference,Omnibus Wald block test,Avoids interpreting school type only through reference-category dummy coefficients.
+Adjusted school comparisons,M4 pairwise linear contrasts with outcome-wise BH-FDR,Shows which school-type differences remain after adjustment.
+Multiple testing,BH-FDR within conceptual hypothesis families,"ESCS, gender, CREATSCH and school blocks treated as separate research-question families."
+Small school group,"Sport / Fine Arts retained in primary model, removed in sensitivity model",Only two sampled schools; estimates require caution.
+Causal interpretation,Not permitted,Cross-sectional PISA associations do not establish causation.

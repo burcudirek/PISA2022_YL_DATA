@@ -1,0 +1,8 @@
+finding_id,finding,estimate,metric
+S1,ESCS is positively associated with science achievement.,0.2117062013019894,Adjusted standardized beta
+S2,CREATOP shows a robust unique positive association with science achievement.,0.1250446241059093,Joint standardized beta
+S3,CREATEFF and OPENART attenuate in the joint model.,,Evidence pattern
+S4,Creative self-report block adds a small but statistically significant amount of explained science variance.,0.0156048181987505,Delta R2
+S5,"No supported moderation of ESCS-science by CREATEFF, CREATOP, or OPENART.",0.0003794900169439,Joint interaction block Delta R2
+S6,CREATOP is the only robust specific indirect-association pathway in the parallel model.,1.117972566270974,Science points per +1 SD ESCS
+S7,CREATSCH adds no significant explanatory variance after ESCS and the three creative self-report indices.,0.0005336471706817,Delta R2

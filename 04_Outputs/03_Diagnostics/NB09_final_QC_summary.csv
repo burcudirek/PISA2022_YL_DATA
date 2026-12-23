@@ -1,0 +1,12 @@
+check,value,pass
+input_students,7250.0,True
+input_schools,196.0,True
+science_PVs,10.0,True
+replicate_weights,80.0,True
+primary_lower_secondary_excluded,0.0,True
+joint_sample_n,6926.0,True
+joint_sample_schools,194.0,True
+max_joint_VIF,1.5529190431565894,True
+bivariate_rows,4.0,True
+focal_creative_rows,3.0,True
+joint_core_rows,4.0,True

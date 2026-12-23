@@ -1,0 +1,8 @@
+item,decision
+Science outcome,Use PV1SCIE–PV10SCIE; never replace with a student-level PV average.
+Sampling variance,W_FSTUWT point estimates; W_FSTURWT1–80; Fay multiplier 0.05.
+PV pooling,Average statistic across 10 PVs; total variance = mean BRR variance + (1+1/10)*between-PV variance.
+Primary science predictors,"ESCS, CREATEFF, CREATOP, OPENART; gender and school type as baseline controls."
+CREATSCH,Exclude from first primary science model; add later as robustness covariate.
+Causal language,Use association / indirect association terminology; cross-sectional PISA data do not establish causality.
+Next notebooks,NB09 direct associations/hierarchical models; NB10 moderation; NB11 indirect-association/mediation.

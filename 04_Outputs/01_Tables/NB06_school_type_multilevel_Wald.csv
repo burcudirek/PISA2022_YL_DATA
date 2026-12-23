@@ -1,0 +1,9 @@
+"outcome","sensitivity","model","wald_chi2","df","p_value","family","p_fdr_bh","significant_fdr_05"
+"CREATEFF","Primary","M4_multilevel",5.40363350210946,5,0.368628550828215,"school_Primary",0.368628550828215,FALSE
+"IMAGINE","Primary","M4_multilevel",37.2957676881593,5,5.22491812704473e-07,"school_Primary",1.04498362540895e-06,TRUE
+"CREATOP","Primary","M4_multilevel",36.0996558601727,5,9.07195817800854e-07,"school_Primary",1.20959442373447e-06,TRUE
+"OPENART","Primary","M4_multilevel",39.6311018888248,5,1.77227604813979e-07,"school_Primary",7.08910419255915e-07,TRUE
+"CREATEFF","Sensitivity: Sport/Fine Arts excluded","M4_multilevel",5.28573949530049,4,0.259214860386888,"school_Sensitivity: Sport/Fine Arts excluded",0.259214860386888,FALSE
+"IMAGINE","Sensitivity: Sport/Fine Arts excluded","M4_multilevel",34.8415656859605,4,5.00677671322336e-07,"school_Sensitivity: Sport/Fine Arts excluded",1.00135534264467e-06,TRUE
+"CREATOP","Sensitivity: Sport/Fine Arts excluded","M4_multilevel",35.4454137988427,4,3.76265871127046e-07,"school_Sensitivity: Sport/Fine Arts excluded",1.00135534264467e-06,TRUE
+"OPENART","Sensitivity: Sport/Fine Arts excluded","M4_multilevel",11.0511023176967,4,0.0259956583766475,"school_Sensitivity: Sport/Fine Arts excluded",0.03466087783553,TRUE

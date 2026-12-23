@@ -1,0 +1,12 @@
+item,decision
+Interpretation,Indirect association only; cross-sectional PISA data do not establish causal mediation.
+Outcome,Science PV1SCIE–PV10SCIE; effects estimated separately by PV and pooled.
+Sampling variance,W_FSTUWT point estimate + 80 W_FSTURWT replicate weights; Fay multiplier 0.05.
+Indirect effect variance,"a*b recomputed in every replicate; BRR variance applied to the product, then pooled across 10 PVs."
+Scaling,ESCS and mediators use replicate-weight-specific weighted z-scores.
+Controls,Female (Male reference) and school type (Anatolian High School reference).
+Population,Lower Secondary excluded from primary school-type models; Sport/Fine Arts retained primary and removed in sensitivity.
+Simple models,"CREATEFF, CREATOP, OPENART tested separately; BH-FDR across 3 indirect effects."
+Parallel model,All three mediators entered simultaneously; BH-FDR across 3 specific indirect effects.
+Primary reporting,"Report a, b, specific indirect ab, direct c-prime, total c, and total indirect."
+Proportion mediated,Not used as primary evidence because ratio estimates can be unstable and causal interpretation is inappropriate.

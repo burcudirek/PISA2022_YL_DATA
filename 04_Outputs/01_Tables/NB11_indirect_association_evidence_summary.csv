@@ -1,0 +1,4 @@
+mediator,simple_indirect_points,simple_p_fdr,simple_significant,parallel_specific_indirect_points,parallel_p_fdr,parallel_significant,no_sport_specific_indirect_points,no_sport_significant,same_direction_no_sport,evidence_pattern
+CREATEFF,0.5132880697944937,0.000175901516856428,True,-0.10518921590839378,0.4983090581027196,False,-0.11421727911751571,False,True,Shared/attenuated in parallel model
+CREATOP,1.1279270769520484,8.624121129913529e-08,True,1.117972566270974,2.8462922314544993e-06,True,1.1309616660819886,True,True,Robust specific indirect association
+OPENART,0.6855405640164492,1.681308683195946e-05,True,0.10776025002264453,0.4983090581027196,False,0.09508120269038926,False,True,Shared/attenuated in parallel model

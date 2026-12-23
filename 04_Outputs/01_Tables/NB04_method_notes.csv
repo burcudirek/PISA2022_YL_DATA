@@ -1,0 +1,12 @@
+issue,decision,rationale
+Design weight,W_FSTUWT,Used for all point estimates.
+Variance estimation,"BRR-Fay, 80 replicate weights",Variance = 0.05 * sum((replicate estimate - full estimate)^2).
+Confidence intervals,Normal approximation,95% CI = estimate ± 1.96 * BRR SE.
+Continuous associations,Weighted Pearson correlation,ESCS and CREATSCH tested separately against four outcomes.
+Gender,Female - Male weighted mean contrast,Four tests adjusted by BH-FDR.
+School type,Design-based Wald test of group-mean equality,Lower Secondary School excluded from primary school-type inference.
+School pairwise tests,All 15 pairs per outcome,BH-FDR applied separately within each outcome.
+Small school group,Sport / Fine Arts High School,Retained in primary analysis but flagged because represented by only two sampled schools.
+Sensitivity analysis,School types with >=5 sampled schools,Checks whether the two-school Sport/Fine Arts group drives omnibus inference.
+Missing data,Analysis-specific complete case,No primary outcome imputation.
+Interpretation,Associational / cross-sectional,No causal wording is warranted.

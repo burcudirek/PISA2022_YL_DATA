@@ -1,0 +1,5 @@
+finding,estimate,p_value
+Base model R2,0.2838171723692613,
+Base + creative block R2,0.2994219905680119,
+Creative block delta R2,0.0156048181987505,3.400002305211896e-06
+CREATSCH additional delta R2,0.0005336471706817,0.4219007008754056

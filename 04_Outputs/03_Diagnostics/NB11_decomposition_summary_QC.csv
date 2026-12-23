@@ -1,0 +1,4 @@
+check,value
+simple_max_abs_decomposition_error,1.3855583347321954e-13
+parallel_max_abs_decomposition_error,4.263256414560601e-14
+parallel_sensitivity_max_abs_decomposition_error,1.7763568394002505e-14

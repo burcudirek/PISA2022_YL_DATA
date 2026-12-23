@@ -1,0 +1,11 @@
+variable,label,role,source,analysis_rule
+PV1SCIE,Science plausible value 1,Outcome plausible value,OECD PISA 2022 student SPSS file,Estimate statistics separately for each PV; never use student-level mean PV.
+PV2SCIE,Science plausible value 2,Outcome plausible value,OECD PISA 2022 student SPSS file,Estimate statistics separately for each PV; never use student-level mean PV.
+PV3SCIE,Science plausible value 3,Outcome plausible value,OECD PISA 2022 student SPSS file,Estimate statistics separately for each PV; never use student-level mean PV.
+PV4SCIE,Science plausible value 4,Outcome plausible value,OECD PISA 2022 student SPSS file,Estimate statistics separately for each PV; never use student-level mean PV.
+PV5SCIE,Science plausible value 5,Outcome plausible value,OECD PISA 2022 student SPSS file,Estimate statistics separately for each PV; never use student-level mean PV.
+PV6SCIE,Science plausible value 6,Outcome plausible value,OECD PISA 2022 student SPSS file,Estimate statistics separately for each PV; never use student-level mean PV.
+PV7SCIE,Science plausible value 7,Outcome plausible value,OECD PISA 2022 student SPSS file,Estimate statistics separately for each PV; never use student-level mean PV.
+PV8SCIE,Science plausible value 8,Outcome plausible value,OECD PISA 2022 student SPSS file,Estimate statistics separately for each PV; never use student-level mean PV.
+PV9SCIE,Science plausible value 9,Outcome plausible value,OECD PISA 2022 student SPSS file,Estimate statistics separately for each PV; never use student-level mean PV.
+PV10SCIE,Science plausible value 10,Outcome plausible value,OECD PISA 2022 student SPSS file,Estimate statistics separately for each PV; never use student-level mean PV.

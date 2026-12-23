@@ -1,0 +1,7 @@
+.venv/
+.work/
+runs/
+__pycache__/
+.ipynb_checkpoints/
+01_Raw_OECD/01_Data_Files/*.zip
+01_Raw_OECD/01_Data_Files/*.sav

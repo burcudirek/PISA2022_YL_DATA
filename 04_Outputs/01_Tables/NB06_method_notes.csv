@@ -1,0 +1,13 @@
+issue,decision,rationale
+Primary inference,NB05 BRR-Fay regression remains primary,PISA replicate weights directly represent the complex sample design for the main thesis inference.
+Purpose of NB06,Multilevel robustness and contextual decomposition,Explicitly models students nested within schools.
+Software,R WeMix,Supports sampling weights at multiple nested levels.
+Level-1 weights,W_FSTUWT rescaled within each school to sum to analytic n_j,Matches OECD's PISA multilevel weighting description.
+Level-2 weights,Sum of W_FSTUWT within each school,Matches OECD's between-school weighting description.
+SEs,Model-based / WeMix fixed-effect SE,Do not label these as BRR-Fay SEs.
+ICC,From survey-weighted random-intercept null model,Represents the proportion of variance associated with between-school differences under the model.
+Contextual CREATSCH,Within-school and school-average components entered simultaneously,Separates individual relative perception from between-school climate association.
+Contextual ESCS,Within-school and school-average components entered simultaneously,Separates student socioeconomic association from school-composition association.
+School type,Anatolian High School is reference,Omnibus multilevel Wald test used in addition to coefficients.
+Sensitivity,Sport / Fine Arts excluded in secondary models,Only two sampled schools represent this group.
+Causality,No causal interpretation,Cross-sectional observational PISA data.

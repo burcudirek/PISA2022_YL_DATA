@@ -1,0 +1,4 @@
+mediator,specific_indirect_points_primary,p_fdr_bh_primary,significant_fdr_05_primary,specific_indirect_points_no_sport,p_fdr_bh_no_sport,significant_fdr_05_no_sport,same_direction
+CREATEFF,-0.10518921590839378,0.4983090581027196,False,-0.11421727911751571,0.5491203833822824,False,True
+CREATOP,1.117972566270974,2.8462922314544993e-06,True,1.1309616660819886,2.935962180726793e-06,True,True
+OPENART,0.10776025002264453,0.4983090581027196,False,0.09508120269038926,0.5491203833822824,False,True

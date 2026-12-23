@@ -1,0 +1,5 @@
+analysis_family,focal_creative_variable,n_complete_case,percent_of_7250,n_schools,weighted_population
+Science ~ ESCS + CREATEFF + gender + school type,CREATEFF,7025,96.89655172413794,196,906559.35843
+Science ~ ESCS + CREATOP + gender + school type,CREATOP,7009,96.67586206896551,196,904182.8437300001
+Science ~ ESCS + OPENART + gender + school type,OPENART,6985,96.34482758620689,196,901302.65008
+Science ~ ESCS + CREATEFF + CREATOP + OPENART + gender + school type,ALL3,6933,95.62758620689655,196,894854.76847

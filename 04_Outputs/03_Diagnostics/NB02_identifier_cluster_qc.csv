@@ -1,0 +1,8 @@
+check,value
+student_id_duplicates,0.0
+missing_student_id,0.0
+missing_school_id,0.0
+n_schools,196.0
+min_students_per_school,2.0
+median_students_per_school,40.0
+max_students_per_school,42.0

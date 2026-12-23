@@ -1,0 +1,2 @@
+source_file,n_students,n_schools,weighted_population,n_replicate_weights,duplicate_student_ids,max_core_missing_percent,all_4_outcomes_complete_case_n,qc_pass
+PISA2022_TUR_analysis_base.parquet,7250,196,933402.05435,80,0,3.6551724137931036,6888,True

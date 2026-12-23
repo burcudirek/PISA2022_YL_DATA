@@ -1,0 +1,2 @@
+domain,n_students,n_plausible_values,n_replicate_weights,pooled_mean,mean_sampling_variance,between_PV_variance,total_variance,total_se,ci95_low,ci95_high,oecd_published_mean_reference,oecd_published_se_reference,absolute_mean_difference_vs_rounded_OECD
+Science,7250,10,80,475.93780209919703,2.822263733020059,0.8138849096384472,3.7175371336223506,1.928091578121317,472.1587426060793,479.7168615923148,476.0,1.9,0.06219790080297116

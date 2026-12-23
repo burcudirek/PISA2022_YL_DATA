@@ -1,0 +1,11 @@
+item,decision
+Outcome,Science PV1SCIE–PV10SCIE; all estimates pooled over 10 PVs.
+Sampling variance,80 BRR-Fay replicate weights; variance multiplier 0.05.
+Primary moderation family,"ESCS×CREATEFF, ESCS×CREATOP, ESCS×OPENART tested separately; BH-FDR across 3 interactions."
+Centering/scaling,ESCS and focal moderator are replicate-weight-specific weighted z-scores; interaction is their product.
+Controls,Female (Male reference) and school type (Anatolian High School reference).
+Population,Lower Secondary excluded from school-type moderation models; Sport/Fine Arts retained primary and removed in sensitivity.
+Follow-up,"Simple slopes at moderator -1, 0, +1 SD; marginal predictions averaged over observed weighted gender/school-type composition."
+Joint robustness,All three creative main effects and all three ESCS interaction terms entered jointly on a common complete-case sample.
+Inference hierarchy,Primary evidence is FDR-controlled interaction term; simple slopes explain direction and should not replace the interaction test.
+Causal language,Moderation is associational; do not use causal buffering/protection language.

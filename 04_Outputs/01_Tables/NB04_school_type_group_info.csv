@@ -1,0 +1,7 @@
+SCHOOL_TYPE,n_students,n_schools,weighted_population,weighted_percent,small_group_flag
+Anatolian High School,3696,98,536647.19963,57.60556075656059,False
+Vocational and Technical Anatolian High School,1940,53,227265.99142,24.39551512738933,False
+Anatolian Imam Hatip High School,917,26,95332.71443,10.23334227211386,False
+Science High School,347,9,52632.4932,5.6497532958194325,False
+Social Sciences High School,251,6,8502.00837,0.9126348931821437,False
+Sport / Fine Arts High School,83,2,11208.8225,1.2031936549346292,True

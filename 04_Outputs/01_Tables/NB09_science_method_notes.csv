@@ -1,0 +1,12 @@
+item,decision
+Science outcome,PV1SCIE–PV10SCIE; statistics estimated separately by PV and pooled.
+Variance,80 W_FSTURWT replicate weights; Fay multiplier 0.05; PV between-imputation variance added.
+Bivariate population,National Türkiye sample; no school-type exclusion because school type is not modeled.
+Primary adjusted population,Lower Secondary excluded; six upper-secondary school-type groups retained.
+Sport/Fine Arts,Retained in primary adjusted models; excluded in sensitivity analysis.
+Continuous predictors,Replicate-weight-specific weighted z standardization. Coefficients report science points per predictor SD and outcome-SD units.
+Primary controls,"ESCS, Female (Male reference), school type (Anatolian High School reference)."
+Creative block,"CREATEFF, CREATOP, OPENART jointly added to base model; pooled ΔR² estimated."
+CREATSCH,Not part of first primary science model; added as robustness covariate on a common complete-case sample.
+Multiple testing,BH-FDR applied to prespecified predictor families.
+Causal language,"All findings are associations. NB11 mediation will be described as indirect association, not causal mediation."

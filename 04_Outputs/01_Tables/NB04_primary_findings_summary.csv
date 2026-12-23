@@ -1,0 +1,17 @@
+research_component,outcome,estimate_type,estimate,ci95_low,ci95_high,p_fdr_bh,significant_fdr_05,note
+ESCS,CREATEFF,Weighted correlation,0.11810628973371004,0.08828624776491949,0.14792633170250058,9.490956431597723e-15,True,Associational; BRR-Fay design-based inference
+ESCS,IMAGINE,Weighted correlation,0.10611479622438805,0.07563596924627418,0.1365936232025019,8.859077481432635e-12,True,Associational; BRR-Fay design-based inference
+ESCS,CREATOP,Weighted correlation,0.12028880106757282,0.09248515656067433,0.14809244557447132,3.0108163241461485e-17,True,Associational; BRR-Fay design-based inference
+ESCS,OPENART,Weighted correlation,0.11521809029009582,0.0887849652786707,0.14165121530152092,2.086159077873132e-17,True,Associational; BRR-Fay design-based inference
+CREATSCH,CREATEFF,Weighted correlation,0.29668292181135303,0.2676378608777449,0.3257279827449612,2.916516461041137e-88,True,Associational; BRR-Fay design-based inference
+CREATSCH,IMAGINE,Weighted correlation,0.14079355158861706,0.11114432343905417,0.17044277973817995,2.621546766219529e-20,True,Associational; BRR-Fay design-based inference
+CREATSCH,CREATOP,Weighted correlation,0.2930155861341011,0.2637340413155072,0.322297130952695,4.753014253237975e-85,True,Associational; BRR-Fay design-based inference
+CREATSCH,OPENART,Weighted correlation,0.2272584892931219,0.19880990887498498,0.2557070697112588,7.904638536491586e-55,True,Associational; BRR-Fay design-based inference
+GENDER,CREATEFF,Female - Male mean difference,-0.04123968372284875,-0.08983051149180062,0.007351144046103111,0.12828901578308927,False,Positive estimate means Female > Male
+GENDER,IMAGINE,Female - Male mean difference,0.3209762302535195,0.257369194129684,0.384583266377355,9.143194250534119e-23,True,Positive estimate means Female > Male
+GENDER,CREATOP,Female - Male mean difference,0.017166030537308016,-0.044011922420200036,0.07834398349481607,0.5823468896102312,False,Positive estimate means Female > Male
+GENDER,OPENART,Female - Male mean difference,0.32443729090213874,0.2788032801157539,0.3700713016885236,1.5589378310020472e-43,True,Positive estimate means Female > Male
+SCHOOL_TYPE,CREATEFF,Omnibus Wald chi-square,24.935003065665462,,,0.0001434182531057359,True,Primary upper-secondary analysis; see pairwise table
+SCHOOL_TYPE,IMAGINE,Omnibus Wald chi-square,63.57342390295315,,,2.9526076900147193e-12,True,Primary upper-secondary analysis; see pairwise table
+SCHOOL_TYPE,CREATOP,Omnibus Wald chi-square,104.7075098091331,,,1.0746109943313743e-20,True,Primary upper-secondary analysis; see pairwise table
+SCHOOL_TYPE,OPENART,Omnibus Wald chi-square,489.6075161108543,,,5.589693418191153e-103,True,Primary upper-secondary analysis; see pairwise table

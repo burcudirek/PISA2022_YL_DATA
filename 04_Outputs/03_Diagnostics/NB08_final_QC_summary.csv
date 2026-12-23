@@ -1,0 +1,7 @@
+check,observed,expected,pass
+n_students,7250.0,7250,True
+n_schools,196.0,196,True
+n_science_PVs,10.0,10,True
+n_replicate_weights,80.0,80,True
+duplicate_student_ids,0.0,0,True
+science_mean_vs_OECD_abs_diff,0.06219790080297116,<=2,True
